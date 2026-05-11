@@ -29,6 +29,32 @@ The 2026-05-11 row is not a 30D SMA pullback. It is included because Monday open
 - Near resistance: 1,072-1,075, then psychological 1,100.
 - Near support: 1,020-1,025, then 1,000, then 950-966 gap-open zone, then 900-904, then 855-865 30D SMA zone.
 
+## LITX 2x long ETF map
+
+LITX is the Tradr 2X Long LITE Daily ETF. It targets 200% of LITE's daily move, net of fees and expenses, through derivatives. Because it resets daily, its 30D SMA should be calculated from LITX's own price history rather than inferred from LITE.
+
+Intraday LITX data checked on 2026-05-11 around 11:34 AM ET:
+
+| Ticker | Open | Intraday low | Intraday high | Last checked | Prior close | Prior 30D SMA | Dynamic 30D SMA | Last vs. prior 30D SMA |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| LITX | 49.31 | 49.00 | 61.00 | 58.84 | 44.49 | 41.79 | 42.76 | +40.8% |
+
+The $47 put strike sits:
+
+- about 20.1% below the 58.84 intraday quote;
+- about 4.1% below today's 49.00 intraday low;
+- about 12.5% above the prior 30D SMA of 41.79.
+
+So a $47 sell put is not a 30D-SMA entry. It is a high-IV bullish income trade that says: "I am willing to own LITX around the post-gap support zone if LITE does not fully reverse the Nasdaq-100 breakout."
+
+My read on the $47 sell put:
+
+- Better risk/reward if the premium gives a breakeven near or below 44-45, because that is closer to Friday's close and below the gap-open area.
+- Acceptable only as a small defined-risk or cash-secured position, because 2x daily ETFs can gap hard if LITE reverses or CPI shocks growth/AI beta.
+- I would avoid selling the $47 put if the premium is thin and the breakeven stays above 46, because that leaves little cushion versus a normal LITX retracement.
+- If LITX pulls back toward 49-51 and holds while LITE stays above 1,000, selling the $47 put is more attractive than selling it after a vertical spike near 59-61.
+- If LITX loses 49 and cannot reclaim it, wait; the next meaningful zones are 44-45 and then the 41-43 30D-SMA area.
+
 ## Trading interpretation
 
 The last several 30D SMA pullbacks all produced strong short-term rebounds, but the current case is no longer a 30D-line add setup. Monday's Nasdaq-100 inclusion gap moved the stock more than 20% above the 30D SMA intraday. That means the optimal add is not "buy blindly after the gap"; it is to wait for either a controlled pullback toward the breakout zone or a clean high-volume consolidation above 1,000.
@@ -46,5 +72,6 @@ Best process:
 - StockAnalysis LITE history: https://stockanalysis.com/stocks/lite/history/
 - StockAnalysis LITE May 8 quote and after-hours: https://stockanalysis.com/stocks/lite/
 - Nasdaq LITE real-time quote: https://api.nasdaq.com/api/quote/LITE/info?assetclass=stocks
+- StockAnalysis LITX history and quote: https://stockanalysis.com/etf/litx/history/
 - FinancialContent May 8 detailed quote: https://markets.financialcontent.com/talkmarkets/quote/detailedquote?Symbol=LITE
 - Public.com LITE after-hours history: https://public.com/stocks/lite/after-hours
