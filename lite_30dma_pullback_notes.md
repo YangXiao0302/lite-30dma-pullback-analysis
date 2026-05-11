@@ -55,6 +55,26 @@ My read on the $47 sell put:
 - If LITX pulls back toward 49-51 and holds while LITE stays above 1,000, selling the $47 put is more attractive than selling it after a vertical spike near 59-61.
 - If LITX loses 49 and cannot reclaim it, wait; the next meaningful zones are 44-45 and then the 41-43 30D-SMA area.
 
+## CPI expectation range for 2026-05-12
+
+April CPI will be released before the open on Tuesday 2026-05-12 at 8:30 AM ET. My working definition of "in line with market expectations" is:
+
+| CPI metric | Expected / acceptable range |
+|---|---:|
+| Headline CPI MoM | +0.5% to +0.6% |
+| Headline CPI YoY | +3.6% to +3.8% |
+| Core CPI MoM | +0.2% to +0.3%; preferably not +0.4% |
+| Core CPI YoY | +2.6% to +2.8% |
+
+For LITE/LITX, the key number is core CPI MoM. The market can probably tolerate a hot headline print if the driver is energy and core stays controlled. The more dangerous outcome is core CPI at +0.4% or higher, especially if Treasury yields jump and AI/high-beta growth sells off.
+
+Trading read for the LITX $47 sell put:
+
+- If headline is around 3.7% YoY and core CPI MoM is +0.2% to +0.3%, the CPI risk is likely "bad but acceptable." I would be willing to sell the $47 put if LITX holds 49-51 or LITE holds roughly 1,000 after the open.
+- If headline is 3.8% but core is still +0.3%, wait for the first 15-30 minutes after the open. If yields fade and LITE reclaims/holds 1,000, the setup is still usable.
+- If core CPI MoM is +0.4% or hotter, do not sell immediately into the first move. Wait for panic pricing, then reassess whether the premium gives a breakeven below 44-45.
+- If CPI is cooler than expected, premium will compress, but the probability of profit improves. In that case, I would still prefer selling only if the breakeven remains near 45.3 or better.
+
 ## Trading interpretation
 
 The last several 30D SMA pullbacks all produced strong short-term rebounds, but the current case is no longer a 30D-line add setup. Monday's Nasdaq-100 inclusion gap moved the stock more than 20% above the 30D SMA intraday. That means the optimal add is not "buy blindly after the gap"; it is to wait for either a controlled pullback toward the breakout zone or a clean high-volume consolidation above 1,000.
